@@ -1,0 +1,7 @@
+query_id,query_type,edges,vertices,components,construction_ms,construction_ms_q1,construction_ms_q3,runs
+1,T_narrow_A_broad,462,549,93,1.2917,1.2705,1.4201,10
+2,T_broad_A_narrow,16,32,16,2.4024,2.0715,3.5875,10
+3,T_narrow_A_narrow,0,0,0,1.4045,1.2749,1.8882,10
+4,T_broad_A_broad,17373,800,1,37.2661,30.9106,42.4451,10
+5,T_mid_A_category,1446,780,1,14.5364,13.3227,16.8099,10
+6,T_mid_A_relation,557,599,69,16.6946,15.1258,18.2882,10

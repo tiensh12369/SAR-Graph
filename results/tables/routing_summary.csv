@@ -1,0 +1,7 @@
+query_id,query_type,time_candidates,attribute_candidates,selectivity_aware_choice,time_first_examined,attribute_first_examined,selectivity_aware_examined,rr_time_ordered_scanned_events,selectivity_aware_scanned_events,event_reduction_vs_rr_time_ordered_pct,equivalent
+1,T_narrow_A_broad,24,480,time_first,24,480,24,7862,2749,65.03,True
+2,T_broad_A_narrow,480,38,attribute_first,480,38,38,57071,4955,91.32,True
+3,T_narrow_A_narrow,48,368,time_first,48,368,48,26041,4706,81.93,True
+4,T_broad_A_broad,480,480,time_first,480,480,480,57071,57071,0.0,True
+5,T_mid_A_category,216,480,time_first,216,480,216,40119,25179,37.24,True
+6,T_mid_A_relation,312,405,time_first,312,405,312,45660,31360,31.32,True

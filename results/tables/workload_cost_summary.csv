@@ -1,0 +1,4 @@
+method,num_queries,mean_query_cost_est_ms,mean_query_cost_est_ms_mean,mean_query_cost_est_ms_std,mean_query_cost_est_ms_q1,mean_query_cost_est_ms_q3,total_workload_cost_est_ms,total_workload_cost_est_ms_mean,total_workload_cost_est_ms_std,total_workload_cost_est_ms_q1,total_workload_cost_est_ms_q3,relative_to_rr_time_ordered,total_derived_ms,relative_derived
+rr_time_ordered_scan,50,29.505,31.5737,4.7496,29.4512,31.2952,1475.2475,1578.6861,237.4809,1472.5606,1564.7606,1.0,1475.25,1.0
+selectivity_aware_unbatched,50,25.688,26.8869,3.5243,24.7491,27.2188,1551.4479,1627.5058,221.3031,1503.3781,1620.2257,1.0517,1549.2913,1.0502
+selectivity_aware_batched,50,17.7113,18.1216,2.67,16.3046,18.6533,1148.7563,1189.2403,177.5219,1081.1554,1197.5537,0.7787,1150.4563,0.7798

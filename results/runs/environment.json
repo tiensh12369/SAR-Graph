@@ -1,0 +1,10 @@
+{
+  "timestamp": "2026-09-18 20:33:21",
+  "python": "CPython 3.13.0",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "cpu": "12th Gen Intel(R) Core(TM) i7-12700K",
+  "logical_cpus": 20,
+  "warmup_runs": 1,
+  "measured_runs": 10,
+  "timer": "time.perf_counter"
+}

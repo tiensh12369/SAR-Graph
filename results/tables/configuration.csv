@@ -1,0 +1,16 @@
+parameter,value
+events,57071
+logical_workers,8
+vertex_home_partitions,24
+time_block_size,50
+shards,480
+directory_size_bytes,853888
+shard_bytes,6372913
+update_batches,10
+events_per_update_batch,2500
+migration_intervals,1 3 5 10 999
+measured_runs,10
+warmup_runs,1
+python,CPython 3.13.0
+platform,Windows-11-10.0.26200-SP0
+cpu,12th Gen Intel(R) Core(TM) i7-12700K
