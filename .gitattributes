@@ -1,0 +1,3 @@
+* text=auto eol=lf
+# Result files are kept byte-for-byte as the scripts write them.
+*.csv -text
