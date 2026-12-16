@@ -2,6 +2,8 @@
 
 Storage-Aware Routing for query-specific graph construction over distributed evolving graphs.
 
+This repository holds the code and results of the paper "Storage-Aware Routing for Query-Specific Graph Construction Over Distributed Evolving Graphs", published in the proceedings of FITAT 2026 and available on [IEEE Xplore](https://ieeexplore.ieee.org/document/11832427) (DOI [10.1109/FITAT70831.2026.11832427](https://doi.org/10.1109/FITAT70831.2026.11832427)).
+
 Historical graph analytics usually needs one fragment of the history: the events inside a time interval that also satisfy vertex or edge predicates. SAR-Graph is a research prototype of a storage layer that decides which parts of a distributed graph history to read before reading any of them. It stores the history as time x partition delta shards with compact synopses, chooses a time-first or predicate-first access path from estimated selectivity, groups the selected shards into one batched request per worker, and builds the query-specific graph that a downstream algorithm consumes.
 
 The prototype is a logical simulation written in pure Python. It runs in a single process, keeps all shards in memory, and models workers and access cost instead of using a network.
@@ -114,7 +116,20 @@ See [results/RESULTS.md](results/RESULTS.md) for settings, all tables, limitatio
 
 ## Citation
 
-S. Kim, C. Retiti Diop Emane, W. Sung, S. Song, K. Bok, and J. Yoo, "Storage-Aware Routing for Query-Specific Graph Construction over Distributed Evolving Graphs," in Proceedings of the 18th International Conference on Frontiers of Information Technology, Applications and Tools (FITAT 2026), Cheongju, Republic of Korea, 2026.
+S. Kim, C. Retiti Diop Emane, W. Sung, S. Song, K. Bok, and J. Yoo, "Storage-Aware Routing for Query-Specific Graph Construction Over Distributed Evolving Graphs," in 2026 18th International Conference on Frontiers of Information Technology, Applications and Tools (FITAT), Cheongju, Republic of Korea, 2026, pp. 1-6, doi: 10.1109/FITAT70831.2026.11832427.
+
+```bibtex
+@inproceedings{kim2026storage,
+  author    = {Kim, Sanghyeuk and {Retiti Diop Emane}, Christopher and Sung, Wooje and Song, Sangho and Bok, Kyoungsoo and Yoo, Jaesoo},
+  title     = {Storage-Aware Routing for Query-Specific Graph Construction Over Distributed Evolving Graphs},
+  booktitle = {2026 18th International Conference on Frontiers of Information Technology, Applications and Tools (FITAT)},
+  address   = {Cheongju, Republic of Korea},
+  publisher = {IEEE},
+  year      = {2026},
+  pages     = {1--6},
+  doi       = {10.1109/FITAT70831.2026.11832427}
+}
+```
 
 ## License
 
